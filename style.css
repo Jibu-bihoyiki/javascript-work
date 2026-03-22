@@ -1,0 +1,37 @@
+body {
+    background-color: #1e1e2f;
+    color: #e0e0e0;
+    font-family: Arial;
+    text-align: center;
+}
+.main{
+    display: flex;
+}
+.di1{
+    margin-left: 20px;
+}
+.div2,.div3{
+    margin-left: 100px;
+}
+
+button {
+    background-color: #7f5af0;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+input {
+    padding: 6px;
+    margin: 5px;
+}
+
+li {
+    list-style: none;
+    margin: 5px;
+    background: #512cb6;
+    padding: 5px;
+    cursor: pointer;
+}
